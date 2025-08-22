@@ -11,7 +11,7 @@ import java.util.List;
 public class OrderService {
 
     //Injection
-    IRepository<Order> orderRepository;
+    private final IRepository<Order> orderRepository;
     private final ProductService productService;
     private final CustomerService customerService;
 
